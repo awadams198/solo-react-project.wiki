@@ -33,3 +33,5 @@
 | location	 | varchar   | not null              |
 | createdAt	 | datetime  | not null              |     
 | updatedAt	 | datetime  | not null              |
+* `userId` references `Users` table
+* `drinkId` references `Sodas` table
