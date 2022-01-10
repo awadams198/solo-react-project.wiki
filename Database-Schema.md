@@ -23,7 +23,7 @@
 | updatedAt      | date      | not null              |
 * `userId` references `Users` table
 
-## `Checkins`
+## `Feed`
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id	         | integer   | not null, primary key |
