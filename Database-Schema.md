@@ -16,12 +16,13 @@
 | Column Name    | Data Type | Details               |
 |----------------|-----------|-----------------------|
 | id             | integer   | primary key, not null |
-| userId         | integer   | not null, foreign key |            |
+| userId         | integer   | not null, foreign key |            
 | name           | varchar   | not null              |
 | description	 | text      | not null              |
 | imageUrl	 | varchar   | not null              |
 | createdAt	 | datetime  | not null              |
 | updatedAt      | date      | not null              |
+* `userId` references `Users table`
 
 ## `Checkins`
 | Column Name    | Data Type | Details               |
