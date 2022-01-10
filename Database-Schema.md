@@ -22,7 +22,7 @@
 | imageUrl	 | varchar   | not null              |
 | createdAt	 | datetime  | not null              |
 | updatedAt      | date      | not null              |
-* `userId` references `Users table`
+* `userId` references `Users` table
 
 ## `Checkins`
 | Column Name    | Data Type | Details               |
