@@ -20,5 +20,15 @@
 | name           | varchar   | not null              |
 | description	 | text      | not null              |
 | imageUrl	 | varchar   | not null              |
-| createdAt	 |datetime   | not null              |
+| createdAt	 | datetime  | not null              |
 | updatedAt      | date      | not null              |
+
+## `Checkins`
+| Column Name    | Data Type | Details               |
+|----------------|-----------|-----------------------|
+| id	         | integer   | not null, primary key |
+| userId         | integer   | not null, foreign key |
+| drinkId	 | integer   | not null, foreign key |
+| location	 | varchar   | not null              |
+| createdAt	 | datetime  | not null              |     
+| updatedAt	 | datetime  | not null              |
