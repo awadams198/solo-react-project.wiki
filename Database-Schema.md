@@ -29,7 +29,6 @@
 | id	         | integer   | not null, primary key |
 | userId         | integer   | not null, foreign key |
 | drinkId	 | integer   | not null, foreign key |
-| location	 | varchar   | not null              |
 | createdAt	 | datetime  | not null              |     
 | updatedAt	 | datetime  | not null              |
 * `userId` references `Users` table
