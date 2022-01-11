@@ -18,7 +18,7 @@
 | id             | integer   | primary key, not null |
 | userId         | integer   | not null, foreign key |            
 | name           | string    | not null              |
-| description	 | text      | not null              |
+| body   	 | text      | not null              |
 | createdAt	 | datetime  | not null              |
 | updatedAt      | date      | not null              |
 * `userId` references `Users` table
